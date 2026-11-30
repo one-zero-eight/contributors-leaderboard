@@ -4,7 +4,7 @@
   months: 6,
   from: "2026-05-30",
   to: "2026-11-30",
-  generated_at: "2026-11-30T17:46:11.492Z",
+  generated_at: "2026-11-30T21:58:48.482Z",
   leaderboards: (
     overall: (
       id: "overall",
@@ -15,12 +15,19 @@
       from: "2026-05-30",
       to: "2026-11-30",
       totals: (
-        commits: 1327,
-        prs_merged: 121,
-        prs_opened: 134,
-        issues: 389,
+        commits: 1856,
+        prs_merged: 124,
+        prs_opened: 135,
+        issues: 392,
       ),
       contributors: (
+      (
+        login: "mainStorne",
+        commits: 573,
+        prs_merged: 15,
+        prs_opened: 17,
+        issues: 6,
+      ),
       (
         login: "dantetemplar",
         commits: 418,
@@ -30,7 +37,7 @@
       ),
       (
         login: "ArtemSBulgakov",
-        commits: 258,
+        commits: 262,
         prs_merged: 0,
         prs_opened: 2,
         issues: 23,
@@ -57,18 +64,11 @@
         issues: 1,
       ),
       (
-        login: "mainStorne",
-        commits: 50,
-        prs_merged: 12,
-        prs_opened: 16,
-        issues: 6,
-      ),
-      (
         login: "ZolotarevAlexandr",
-        commits: 45,
+        commits: 47,
         prs_merged: 2,
         prs_opened: 2,
-        issues: 25,
+        issues: 28,
       ),
       (
         login: "Aydar-art",
@@ -270,10 +270,10 @@
       from: "2026-05-30",
       to: "2026-11-30",
       totals: (
-        commits: 376,
-        prs_merged: 41,
-        prs_opened: 43,
-        issues: 164,
+        commits: 377,
+        prs_merged: 42,
+        prs_opened: 44,
+        issues: 165,
       ),
       contributors: (
       (
@@ -337,13 +337,20 @@
         commits: 9,
         prs_merged: 0,
         prs_opened: 0,
-        issues: 4,
+        issues: 5,
       ),
       (
         login: "fivan999",
         commits: 8,
         prs_merged: 1,
         prs_opened: 1,
+        issues: 0,
+      ),
+      (
+        login: "mainStorne",
+        commits: 3,
+        prs_merged: 3,
+        prs_opened: 4,
         issues: 0,
       ),
       (
@@ -359,13 +366,6 @@
         prs_merged: 1,
         prs_opened: 1,
         issues: 2,
-      ),
-      (
-        login: "mainStorne",
-        commits: 2,
-        prs_merged: 2,
-        prs_opened: 3,
-        issues: 0,
       ),
       (
         login: "SerafimSoldatov",
@@ -413,12 +413,19 @@
       from: "2026-05-30",
       to: "2026-11-30",
       totals: (
-        commits: 635,
-        prs_merged: 21,
+        commits: 747,
+        prs_merged: 22,
         prs_opened: 28,
-        issues: 129,
+        issues: 130,
       ),
       contributors: (
+      (
+        login: "ArtemSBulgakov",
+        commits: 152,
+        prs_merged: 0,
+        prs_opened: 1,
+        issues: 7,
+      ),
       (
         login: "dantetemplar",
         commits: 150,
@@ -427,11 +434,11 @@
         issues: 5,
       ),
       (
-        login: "ArtemSBulgakov",
-        commits: 148,
-        prs_merged: 0,
-        prs_opened: 1,
-        issues: 7,
+        login: "mainStorne",
+        commits: 132,
+        prs_merged: 4,
+        prs_opened: 5,
+        issues: 1,
       ),
       (
         login: "dofi4ka",
@@ -462,13 +469,6 @@
         issues: 0,
       ),
       (
-        login: "mainStorne",
-        commits: 25,
-        prs_merged: 3,
-        prs_opened: 5,
-        issues: 1,
-      ),
-      (
         login: "danillatency",
         commits: 22,
         prs_merged: 0,
@@ -491,10 +491,10 @@
       ),
       (
         login: "ZolotarevAlexandr",
-        commits: 12,
+        commits: 13,
         prs_merged: 0,
         prs_opened: 0,
-        issues: 11,
+        issues: 12,
       ),
       (
         login: "AzaliaAlisheva",
@@ -612,25 +612,25 @@
       from: "2026-10-30",
       to: "2026-11-30",
       totals: (
-        commits: 138,
-        prs_merged: 5,
-        prs_opened: 8,
-        issues: 18,
+        commits: 501,
+        prs_merged: 8,
+        prs_opened: 9,
+        issues: 21,
       ),
       contributors: (
       (
+        login: "mainStorne",
+        commits: 376,
+        prs_merged: 6,
+        prs_opened: 7,
+        issues: 0,
+      ),
+      (
         login: "ArtemSBulgakov",
-        commits: 71,
+        commits: 75,
         prs_merged: 0,
         prs_opened: 0,
         issues: 7,
-      ),
-      (
-        login: "mainStorne",
-        commits: 19,
-        prs_merged: 3,
-        prs_opened: 6,
-        issues: 0,
       ),
       (
         login: "dantetemplar",
@@ -641,10 +641,10 @@
       ),
       (
         login: "ZolotarevAlexandr",
-        commits: 9,
+        commits: 11,
         prs_merged: 0,
         prs_opened: 0,
-        issues: 4,
+        issues: 7,
       ),
       (
         login: "upconett",
